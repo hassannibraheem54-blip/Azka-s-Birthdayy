@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Azkii ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         BACKGROUND EFFECTS
+    ========================================== -->
+
+    <div class="ambient"></div>
+
+    <div class="floating-zone left-zone"></div>
+    <div class="floating-zone right-zone"></div>
+
+    <div id="particles"></div>
+
+    <!-- =========================================
+         MUSIC
+    ========================================== -->
+
+    <audio id="music" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-control" onclick="toggleMusic()">
+        <span id="musicIcon">♫</span>
+        <span id="musicText">Music</span>
+    </button>
+
+
+    <!-- =========================================
+         MAIN WRAPPER
+    ========================================== -->
+
+    <main>
+
+
+        <!-- ===============================
+             OPENING
+        ================================ -->
+
+        <section class="page active" id="page1">
+
+            <div class="opening-content">
+
+                <div class="small-line">
+                    A little something...
+                </div>
+
+                <h1 class="main-title">
+                    For My <span>Azkii</span>
+                </h1>
+
+                <p class="typing" id="typingText"></p>
+
+                <div class="gift-wrapper">
+
+                    <div class="gift-glow"></div>
+
+                    <div class="gift" id="gift" onclick="openGift()">
+
+                        <div class="gift-lid">
+
+                            <div class="ribbon-horizontal"></div>
+
+                        </div>
+
+                        <div class="gift-body">
+
+                            <div class="ribbon-vertical"></div>
+
+                            <div class="gift-shine"></div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="gift-shadow"></div>
+
+                </div>
+
+                <p class="hint">
+                    Tap the gift ❤️
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===============================
+             INTRO
+        ================================ -->
+
+        <section class="page" id="page2">
+
+            <div class="content-box intro-box">
+
+                <div class="section-symbol">
+                    ♡
+                </div>
+
+                <p class="eyebrow">
+                    THIS IS FOR YOU
+                </p>
+
+                <h2>
+                    My Beautiful <span>Azkii</span>
+                </h2>
+
+                <div class="line"></div>
+
+                <p class="large-text">
+                    Out of all the people in this world,
+                    somehow life brought you into mine.
+                </p>
+
+                <p class="normal-text">
+                    And honestly...
+                    <br>
+                    that's one of the things
+                    I'm most grateful for. ❤️
+                </p>
+
+                <button class="romantic-btn" onclick="goTo(3)">
+                    Continue <span>♡</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===============================
+             LOVE LETTER
+        ================================ -->
+
+        <section class="page" id="page3">
+
+            <div class="content-box letter-box">
+
+                <p class="eyebrow">
+                    A LETTER FROM HASNAIN
+                </p>
+
+                <h2>
+                    To My <span>Azkii</span>
+                </h2>
+
+                <div class="letter">
+
+                    <p>
+                        Azka,
+                    </p>
+
+                    <p>
+                        I don't know if words can ever completely
+                        explain what you mean to me, but today
+                        I want to try.
+                    </p>
+
+                    <p>
+                        You are not just a person I love.
+                        You are a beautiful part of my life,
+                        a reason behind many of my smiles,
+                        and someone whose happiness genuinely
+                        matters to me.
+                    </p>
+
+                    <p>
+                        Sometimes I may not say everything
+                        perfectly, but please know that
+                        having you in my life means more to me
+                        than I can explain.
+                    </p>
+
+                    <p>
+                        I hope this new year of your life brings
+                        you everything your heart wishes for.
+                        I hope you smile more, dream bigger,
+                        and always remember how special you are.
+                    </p>
+
+                    <p>
+                        And whenever you look back at this day,
+                        I hope this little website reminds you
+                        that somewhere there is a Hasnain
+                        who wanted to make your birthday
+                        a little more beautiful.
+                    </p>
+
+                    <p class="signature">
+                        Always yours,<br>
+                        <span>Hasnain ❤️</span>
+                    </p>
+
+                </div>
+
+                <button class="romantic-btn" onclick="goTo(4)">
+                    There's more... ✨
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===============================
+             WHY SPECIAL
+        ================================ -->
+
+        <section class="page" id="page4">
+
+            <div class="content-box reasons-box">
+
+                <p class="eyebrow">
+                    JUST A FEW REASONS
+                </p>
+
+                <h2>
+                    Why You're <span>Special</span>
+                </h2>
+
+                <div class="reasons">
+
+                    <div class="reason">
+                        <div class="reason-icon">♡</div>
+                        <h3>Your Smile</h3>
+                        <p>
+                            It has a way of making
+                            everything feel better.
+                        </p>
+                    </div>
+
+                    <div class="reason">
+                        <div class="reason-icon">✦</div>
+                        <h3>Your Heart</h3>
+                        <p>
+                            There's something genuinely
+                            beautiful about you.
+                        </p>
+                    </div>
+
+                    <div class="reason">
+                        <div class="reason-icon">∞</div>
+                        <h3>Your Presence</h3>
+                        <p>
+                            Even ordinary moments feel
+                            a little more special with you.
+                        </p>
+                    </div>
+
+                </div>
+
+                <button class="romantic-btn" onclick="goTo(5)">
+                    One Last Thing ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===============================
+             BIRTHDAY
+        ================================ -->
+
+        <section class="page" id="page5">
+
+            <div class="birthday-content">
+
+                <div class="cake-wrap">
+
+                    <div class="cake-glow"></div>
+
+                    <div class="cake">
+                        🎂
+                    </div>
+
+                </div>
+
+                <p class="eyebrow">
+                    TODAY IS YOUR DAY
+                </p>
+
+                <h1 class="birthday-title">
+                    Happy Birthday
+                </h1>
+
+                <h2 class="azkii-name">
+                    My Azkii ❤️
+                </h2>
+
+                <p class="birthday-text">
+                    May your smile never fade,
+                    <br>
+                    may your heart always stay happy,
+                    <br>
+                    and may every beautiful dream
+                    <br>
+                    find its way to you.
+                </p>
+
+                <button class="celebrate-btn" onclick="celebrate()">
+                    Celebrate With Me 🎉
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===============================
+             FINAL
+        ================================ -->
+
+        <section class="page" id="page6">
+
+            <div class="final-content">
+
+                <div class="final-heart">
+                    ❤️
+                </div>
+
+                <p class="eyebrow">
+                    ONE LAST MESSAGE
+                </p>
+
+                <h1>
+                    I Love You,
+                    <span>Azkii</span>
+                </h1>
+
+                <div class="final-line"></div>
+
+                <p class="final-message">
+                    No matter how many birthdays come,
+                    <br>
+                    I hope I get to see you smile
+                    <br>
+                    through many more of them.
+                </p>
+
+                <p class="forever">
+                    Forever yours,
+                    <br>
+                    <strong>Hasnain ❤️</strong>
+                </p>
+
+                <div class="tiny-hearts">
+                    ♡ &nbsp; ♥ &nbsp; ♡
+                </div>
+
+                <button class="restart-btn" onclick="restart()">
+                    Replay ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         CONFETTI
+    ========================================== -->
+
+    <div id="confetti"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
